@@ -34,7 +34,7 @@ services:
     networks: [labnet]
 
   minio:
-    image: minio/minio:latest
+    image: quay.io/minio/minio:RELEASE.2025-02-07T23-21-09Z
     container_name: lab-minio
     command: server /data --console-address ":9001"
     environment:
